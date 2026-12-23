@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 小组件选择器预览用的曲线（静态折线）：只给 previewLayout 用，真机渲染时会被 Bitmap 覆盖 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="48dp"
+    android:viewportWidth="100"
+    android:viewportHeight="40">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FB7185"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M2,34 L12,30 L22,31 L32,26 L44,28 L56,20 L66,22 L76,14 L88,10 L98,12" />
+</vector>

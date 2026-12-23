@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  固定三档之一：Large（4×4 格，250×250dp）。
+  规则同 small：min == max + resizeMode="none" 双重锁死，不可缩放。
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minHeight="250dp"
+    android:minResizeWidth="250dp"
+    android:minResizeHeight="250dp"
+    android:maxResizeWidth="250dp"
+    android:maxResizeHeight="250dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="4"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/ecowitt_widget_v4_large"
+    android:previewLayout="@layout/ecowitt_widget_preview_large"
+    android:resizeMode="none"
+    android:widgetCategory="home_screen" />

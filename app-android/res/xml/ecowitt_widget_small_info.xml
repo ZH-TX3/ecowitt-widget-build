@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  固定三档之一：Small（2×2 格，110dp 见方）。
+  min/max resize 锁死 + resizeMode="none"：长按组件不出缩放手柄；
+  部分国产 launcher 仍会忽略 resizeMode，min == max 是第二道兜底。
+  targetCellWidth/Height 是 API 31+ 的属性，低版本读 minWidth/minHeight（官方公式 70×n−30）。
+  实际刷新靠 App 主动 updateAppWidget / 自拉取 JobScheduler；updatePeriodMillis 只当 30 分钟看门狗。
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="110dp"
+    android:minHeight="110dp"
+    android:minResizeWidth="110dp"
+    android:minResizeHeight="110dp"
+    android:maxResizeWidth="110dp"
+    android:maxResizeHeight="110dp"
+    android:targetCellWidth="2"
+    android:targetCellHeight="2"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/ecowitt_widget_v4_small"
+    android:previewLayout="@layout/ecowitt_widget_preview_small"
+    android:resizeMode="none"
+    android:widgetCategory="home_screen" />
